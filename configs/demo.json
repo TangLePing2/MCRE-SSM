@@ -1,0 +1,1 @@
+{"regimes": 6, "hidden": 16, "max_age": 168, "max_lag": 6, "epochs": 2, "learning_rate": 0.001, "train_fraction": 0.75, "chunk_hours": 24, "seed": 37}
